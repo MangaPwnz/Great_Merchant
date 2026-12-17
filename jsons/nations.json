@@ -23,10 +23,7 @@
     "uniqueName": "Shifting",
     "uniques": [
         "[+1 Food] from each Trade Route <for every adjacent [Desert]>",
-        "May buy [Cathedral] buildings with [Gold] [in all cities]",
-        "May buy [Monastery] buildings with [Gold] [in all cities]",
-        "May buy [Mosque] buildings with [Gold] [in all cities]",
-        "May buy [Pagoda] buildings with [Gold] [in all cities]",
+        "May buy [Mosque] buildings with [Gold] [in all cities] <in cities with a major religion>",
         ],
     "cities": ["Zimna", "Kentamys", "Karrandar", "Oenga", "Uska", "Menavin", "Uryno", "Medordan", "Yith", "Selamont", "Somaj", "Imz", "Acareyn", "Tevan", "Brama", "Melantur", "Dainej", "Alandarin", "Chadhun", "Rouster", "Aduran", "Calal", "Lionith", "Naclaran", "Magomaj"]
 }
